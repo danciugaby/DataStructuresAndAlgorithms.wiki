@@ -1,0 +1,10 @@
+Welcome to the DataStructuresAndAlgorithms wiki!
+
+Here will be presented samples of source code written in laboratory.
+Helpful links:
+
+http://vega.unitbv.ro/~danciu/algoritmi.html
+http://danciugabriel.ro/
+
+
+
