@@ -8,4 +8,4 @@ http://danciugabriel.ro/
 
 List of laboratories:
 
-[Stacks-Queues](https://github.com/danciugaby/DataStructuresAndAlgorithms/wiki/Laboratory-2)
+[Lab2: Stacks-Queues](https://github.com/danciugaby/DataStructuresAndAlgorithms/wiki/Laboratory-2)
