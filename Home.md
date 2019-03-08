@@ -6,5 +6,6 @@ Helpful links:
 http://vega.unitbv.ro/~danciu/algoritmi.html
 http://danciugabriel.ro/
 
+List of laboratories:
 
 
