@@ -11,3 +11,5 @@ List of laboratories:
 [Lab2: Stacks-Queues](https://github.com/danciugaby/DataStructuresAndAlgorithms/wiki/Laboratory-2)
 
 [Lab3: Heaps](https://github.com/danciugaby/DataStructuresAndAlgorithms/wiki/Laboratory-3)
+
+[Lab4: Trees](https://github.com/danciugaby/DataStructuresAndAlgorithms/wiki/Laboratory-4)
