@@ -13,3 +13,5 @@ List of laboratories:
 [Lab3: Heaps](https://github.com/danciugaby/DataStructuresAndAlgorithms/wiki/Laboratory-3)
 
 [Lab4: Trees](https://github.com/danciugaby/DataStructuresAndAlgorithms/wiki/Laboratory-4)
+
+[Lab5: Dijkstra](https://github.com/danciugaby/DataStructuresAndAlgorithms/wiki/Laboratory-5)
