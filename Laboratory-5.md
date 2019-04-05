@@ -1,4 +1,4 @@
-Disktra
+Dijsktra
 
 Problem:
 https://en.wikipedia.org/wiki/Dijkstra%27s_algorithm
