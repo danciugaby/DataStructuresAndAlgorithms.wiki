@@ -1,3 +1,5 @@
+Prim's Algorithm: Minimum Spanning Tree (MST)
+
 Problem:
 
 https://en.wikipedia.org/wiki/Prim%27s_algorithm
