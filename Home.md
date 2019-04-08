@@ -16,4 +16,4 @@ List of laboratories:
 
 [Lab5: Dijkstra](https://github.com/danciugaby/DataStructuresAndAlgorithms/wiki/Laboratory-5)
 
-[Lab5: Dijkstra](https://github.com/danciugaby/DataStructuresAndAlgorithms/wiki/Laboratory-6)
+[Lab6: Prim](https://github.com/danciugaby/DataStructuresAndAlgorithms/wiki/Laboratory-6)
