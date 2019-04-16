@@ -18,6 +18,5 @@ List of laboratories:
 
 [Lab6: Prim](https://github.com/danciugaby/DataStructuresAndAlgorithms/wiki/Laboratory-6)
 
-[Lab6: Div&Conq](https://github.com/danciugaby/DataStructuresAndAlgorithms/wiki/Laboratory-7)
-
+[Lab7: Div&Conq](https://github.com/danciugaby/DataStructuresAndAlgorithms/wiki/Laboratory-7)
 
