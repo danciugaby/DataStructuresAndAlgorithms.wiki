@@ -8,6 +8,8 @@ http://danciugabriel.ro/
 
 List of laboratories:
 
+[Lab1: Matching Problem](https://github.com/danciugaby/DataStructuresAndAlgorithms/wiki/Laboratory-1)
+
 [Lab2: Stacks-Queues](https://github.com/danciugaby/DataStructuresAndAlgorithms/wiki/Laboratory-2)
 
 [Lab3: Heaps](https://github.com/danciugaby/DataStructuresAndAlgorithms/wiki/Laboratory-3)
